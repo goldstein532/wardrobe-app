@@ -13747,7 +13747,7 @@
     1520,
     1521
    ],
-   "text": "Saint Laurent Paris AW14 Studded Leather Patch Knit Sweater➕\n\nSAINT LAURENT PARIS- рок-н-ролльная эстетика в минималистичной форме.\nГлавный элемент- треугольная вставка у горловины, украшенная металлическими заклёпками. Эта деталь отсылает к панк-культуре и эстетике рок-сцены, которые стали важной частью Saint Laurent при Эди Слимане. На фоне лаконичного трикотажа металлический декор выглядит особенно выразительно-  без крупных логотипов и очевидной демонстрации бренда.\n\n•Size: S (S-M)\n•Cond: 9.9/10 \n•ОРИГИНАЛ, любые проверки✅\n\n•Price: 17.900₽\nСПБ/ДОСТАВКА\n\n КУПИТЬ/ЗАДАТЬ ВОПРОС\n\n#наличие\nДоп фото👇",
+   "text": "Saint Laurent Paris AW14 Studded Leather Patch Knit Sweater➕\n\nSAINT LAURENT PARIS- рок-н-ролльная эстетика в минималистичной форме.\nГлавный элемент- треугольная вставка у горловины, украшенная металлическими заклёпками. Эта деталь отсылает к панк-культуре и эстетике рок-сцены, которые стали важной частью Saint Laurent при Эди Слимане. На фоне лаконичного трикотажа металлический декор выглядит особенно выразительно-  без крупных логотипов и очевидной демонстрации бренда.\n\n•Size: S (S-M)\n•Cond: 9.9/10 \n•ОРИГИНАЛ, любые проверки✅\n\n❗️SOLD ❗️\n\n•Price: 17.900₽\nСПБ/ДОСТАВКА\n\n КУПИТЬ/ЗАДАТЬ ВОПРОС\n\n#продано\nДоп фото👇",
    "entities": [
     {
      "type": "blockquote",
@@ -13756,7 +13756,7 @@
     },
     {
      "type": "text_link",
-     "offset": 564,
+     "offset": 575,
      "length": 21,
      "url": "https://t.me/nasonchikh_mngr"
     }
@@ -13810,7 +13810,7 @@
    "item_ids": [
     126
    ],
-   "last_status": "available",
+   "last_status": "sold",
    "retired": false
   },
   {
@@ -25422,9 +25422,9 @@
    "id": 126,
    "post_key": "-1184099784:gw1516",
    "part": 0,
-   "status": "reserved",
+   "status": "sold",
    "created_at": 1792865279,
-   "updated_at": 1795808602,
+   "updated_at": 1795893557,
    "hidden": false,
    "title": "Saint Laurent Paris AW14 Studded Leather Patch Knit Sweater",
    "brand": "Saint Laurent",
@@ -25492,7 +25492,7 @@
      1516
     ]
    ],
-   "status_changed_at": 1795808602,
+   "status_changed_at": 1795893557,
    "sale_price": null,
    "sale_at": 0
   },
