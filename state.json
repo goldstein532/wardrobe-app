@@ -15886,6 +15886,31 @@
    "item_ids": [],
    "last_status": null,
    "retired": false
+  },
+  {
+   "key": "-1184099784:m1731",
+   "chat_id": -1184099784,
+   "chat_username": "nasonchikh_wardrobe",
+   "date": 1796069423,
+   "message_ids": [
+    1731
+   ],
+   "text": null,
+   "entities": [],
+   "text_message_id": null,
+   "photos": [
+    {
+     "file_id": "https://cdn4.telesco.pe/file/JfZZNw9JVil09tYmdubb2MGBXmWcCmfMeLTIG3LivaxgpLy-4tUAZ3IZUYFnyRfth-ByAbMjek6ILFtOQvUikADZzVvAJDNKORSvZx8QcHEAROYZYmSDRYxG_OijYxPlr12Rco_ea_wnQx9lbvN7wsB5IIWpLF4MKsxCi4kFJwFwTwM6diQjBNNDBwuYZSIvZUJTp5G97EzAZ9Mt3l4S6dz1dZMcfeJp3YnpsL8bSMLA-AzIZzXSt52ykXvqq6d4nQN2Ylj7wAuuRhXfqOqq9Q3uz1As88dzgYHWS14vPfASOoPMfBKtt-RPFgAALtvXYkUQNtfNMGel6LORwPnMDw",
+     "file_unique_id": "nasonchikh_wardrobe-1731",
+     "width": 0,
+     "height": 0,
+     "message_id": 1731
+    }
+   ],
+   "alias_of": null,
+   "item_ids": [],
+   "last_status": null,
+   "retired": false
   }
  ],
  "msg_index": {
@@ -16878,7 +16903,8 @@
   "-1184099784:1717": "-1184099784:gw1714",
   "-1184099784:1718": "-1184099784:gw1714",
   "-1184099784:1719": "-1184099784:gw1714",
-  "-3867956109:56": "-3867956109:m56"
+  "-3867956109:56": "-3867956109:m56",
+  "-1184099784:1731": "-1184099784:m1731"
  },
  "items": [
   {
