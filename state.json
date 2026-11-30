@@ -15861,6 +15861,31 @@
    ],
    "last_status": "sold",
    "retired": false
+  },
+  {
+   "key": "-3867956109:m56",
+   "chat_id": -3867956109,
+   "chat_username": "nasoncikh_express",
+   "date": 1796030534,
+   "message_ids": [
+    56
+   ],
+   "text": "Можно сказать, что они были частью промо к двум альбомам, ОЧЕНЬ КРУТАЯ И РЕДКАЯ ВЕЩЬ ДЛЯ ФАНАТОВ И НЕ ТОЛЬКО",
+   "entities": [],
+   "text_message_id": 56,
+   "photos": [
+    {
+     "file_id": "https://cdn4.telesco.pe/file/BkkdklXr7ol6EhjpF-Z6AUcADuxlxnGJHw6xv9mTBAtqwBfBF9ovVeoUvWcBtbzymL7MaM6kvFZzl3NBQo9ycfXJUq0oVGy5ZUZEGir2nIb33N3x8YZC68bz6-iTohwH2At88M0fBPIoz0zWa7wU_r-CBD2THeqMHwad1w7PYfwwEsr1DwvDzdPtWV9OQktScwxmpwrO_qjLc1b6RyYAP23Jk9P00pS5FD2qCUZ31FWQBlWNYkcbgVtxjoaGNexgTpNU5mdwp9Lp83drfWHj8isXt9aZsxNUvC1pYePcdTA-SGAAQix2fD-USVnq2FBZdfWza5T9_iDssRFGeSckDQ.jpg",
+     "file_unique_id": "nasoncikh_express-56",
+     "width": 0,
+     "height": 0,
+     "message_id": 56
+    }
+   ],
+   "alias_of": null,
+   "item_ids": [],
+   "last_status": null,
+   "retired": false
   }
  ],
  "msg_index": {
@@ -16852,7 +16877,8 @@
   "-1184099784:1716": "-1184099784:gw1714",
   "-1184099784:1717": "-1184099784:gw1714",
   "-1184099784:1718": "-1184099784:gw1714",
-  "-1184099784:1719": "-1184099784:gw1714"
+  "-1184099784:1719": "-1184099784:gw1714",
+  "-3867956109:56": "-3867956109:m56"
  },
  "items": [
   {
