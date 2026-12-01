@@ -15911,6 +15911,31 @@
    "item_ids": [],
    "last_status": null,
    "retired": false
+  },
+  {
+   "key": "-1184099784:m1733",
+   "chat_id": -1184099784,
+   "chat_username": "nasonchikh_wardrobe",
+   "date": 1796115640,
+   "message_ids": [
+    1733
+   ],
+   "text": "МОИ НОВЫЕ СТОЯТ ВСЕГО 18.900₽",
+   "entities": [],
+   "text_message_id": 1733,
+   "photos": [
+    {
+     "file_id": "https://cdn4.telesco.pe/file/Ybk3z-1Wh3YHvWsLqv72zpEWBL8ho4avsThragRVzFlQ6wCRm1-KMLpsr0bphplosVytFkZoBih2eLdMAyP3N4M616_hlRJTlrNYfffoRvlZzYyOq8h8lsZHTndQ6ti5dtyIfoJqTq12sekPCP6FAH1X9EOQXqHIe__ghN5qJ-gpqJ7rEOg1GZljRpNP9B0Fa9BcqtQmJVx5rawl9ZmY2a78ZZIzGCIFmcmTcYTfZJDUhm8MnO9FmtTUOV736dC85VuHdfaNzXCXkiDQQ9mLU4D9mJgQ73rPnIcHxfZqlHdzDxrcanqN85Bp0bF5a64UeknrI2X3kJvvX0IEA0butA",
+     "file_unique_id": "nasonchikh_wardrobe-1733",
+     "width": 0,
+     "height": 0,
+     "message_id": 1733
+    }
+   ],
+   "alias_of": null,
+   "item_ids": [],
+   "last_status": null,
+   "retired": false
   }
  ],
  "msg_index": {
@@ -16904,7 +16929,8 @@
   "-1184099784:1718": "-1184099784:gw1714",
   "-1184099784:1719": "-1184099784:gw1714",
   "-3867956109:56": "-3867956109:m56",
-  "-1184099784:1731": "-1184099784:m1731"
+  "-1184099784:1731": "-1184099784:m1731",
+  "-1184099784:1733": "-1184099784:m1733"
  },
  "items": [
   {
