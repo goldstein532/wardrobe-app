@@ -15968,6 +15968,30 @@
    "item_ids": [],
    "last_status": null,
    "retired": false
+  },
+  {
+   "key": "-1184099784:m1734",
+   "chat_id": -1184099784,
+   "chat_username": "nasonchikh_wardrobe",
+   "date": 1796235081,
+   "message_ids": [
+    1734
+   ],
+   "text": "Продам 1.440¥\n@nasonchikh_mngr",
+   "entities": [
+    {
+     "type": "text_link",
+     "offset": 14,
+     "length": 16,
+     "url": "https://t.me/nasonchikh_mngr"
+    }
+   ],
+   "text_message_id": 1734,
+   "photos": [],
+   "alias_of": null,
+   "item_ids": [],
+   "last_status": null,
+   "retired": false
   }
  ],
  "msg_index": {
@@ -16963,7 +16987,8 @@
   "-3867956109:56": "-3867956109:m56",
   "-1184099784:1731": "-1184099784:m1731",
   "-1184099784:1733": "-1184099784:m1733",
-  "-3867956109:57": "-3867956109:m57"
+  "-3867956109:57": "-3867956109:m57",
+  "-1184099784:1734": "-1184099784:m1734"
  },
  "items": [
   {
