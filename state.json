@@ -15936,6 +15936,38 @@
    "item_ids": [],
    "last_status": null,
    "retired": false
+  },
+  {
+   "key": "-3867956109:m57",
+   "chat_id": -3867956109,
+   "chat_username": "nasoncikh_express",
+   "date": 1796229327,
+   "message_ids": [
+    57
+   ],
+   "text": "отзывы",
+   "entities": [
+    {
+     "type": "text_link",
+     "offset": 0,
+     "length": 6,
+     "url": "https://t.me/nasonchikh_feedback"
+    }
+   ],
+   "text_message_id": 57,
+   "photos": [
+    {
+     "file_id": "https://cdn4.telesco.pe/file/eaa5sXh7aiNPs8YfWFKzz3sroq5T9bgeM0ZW6Fg0oWiQPBwFaSZQ_yFkqhzdFc5l4TM04El3scylxK4KGDZQfRYD_o9FMXTzo8617Sp01MCEfnUTBjiBXyTpuaIWywrntwfcVD00wxygs1MgT5IHk-xqESTea4mAnfF48ZDoSvI0sSlvIa6mfEv3gP5Ac8KegPfnM-Ne_ivasHLRdaNI2Ev8OIdESQpLfK7MXo2L-IzNOUvbmD6OM-Kzkl0Vv4JEnB_AxkD8gkBn9-qzpE0gf_o-aKoze41W9CLt0Mds42Yvju_nBrK1OdivLkkgAZzigHApqoTzt2Xi9JFcCHOWOA.jpg",
+     "file_unique_id": "nasoncikh_express-57",
+     "width": 0,
+     "height": 0,
+     "message_id": 57
+    }
+   ],
+   "alias_of": null,
+   "item_ids": [],
+   "last_status": null,
+   "retired": false
   }
  ],
  "msg_index": {
@@ -16930,7 +16962,8 @@
   "-1184099784:1719": "-1184099784:gw1714",
   "-3867956109:56": "-3867956109:m56",
   "-1184099784:1731": "-1184099784:m1731",
-  "-1184099784:1733": "-1184099784:m1733"
+  "-1184099784:1733": "-1184099784:m1733",
+  "-3867956109:57": "-3867956109:m57"
  },
  "items": [
   {
