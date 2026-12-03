@@ -15992,6 +15992,30 @@
    "item_ids": [],
    "last_status": null,
    "retired": false
+  },
+  {
+   "key": "-1184099784:m1736",
+   "chat_id": -1184099784,
+   "chat_username": "nasonchikh_wardrobe",
+   "date": 1796296730,
+   "message_ids": [
+    1736
+   ],
+   "text": "куплю $ \nмного\n@airflora",
+   "entities": [
+    {
+     "type": "text_link",
+     "offset": 15,
+     "length": 9,
+     "url": "https://t.me/airflora"
+    }
+   ],
+   "text_message_id": 1736,
+   "photos": [],
+   "alias_of": null,
+   "item_ids": [],
+   "last_status": null,
+   "retired": false
   }
  ],
  "msg_index": {
@@ -16988,7 +17012,8 @@
   "-1184099784:1731": "-1184099784:m1731",
   "-1184099784:1733": "-1184099784:m1733",
   "-3867956109:57": "-3867956109:m57",
-  "-1184099784:1734": "-1184099784:m1734"
+  "-1184099784:1734": "-1184099784:m1734",
+  "-1184099784:1736": "-1184099784:m1736"
  },
  "items": [
   {
