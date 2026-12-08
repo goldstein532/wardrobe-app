@@ -7125,7 +7125,7 @@
     732,
     733
    ],
-   "text": "Hysteric XXX The Cramps \"Rock 'N' Roll Monster Bash\" sweatshirt 🤩\n\n Hysteric XXX- это премиальная линейка бренда Hysteric Glamour\nThe Cramps — культовая американская группа, образованная в 1976 году, стоявшая у истоков жанра сайкобилли . Они сочетали панк-рок, рокабилли, блюз и эстетику фильмов ужасов.\n\n\n•Size: S\n•Cond: 9/10 \n•ОРИГИНАЛ, любые проверки✅\n\n•Price: 10.900₽\nСПБ/ДОСТАВКА\n\n КУПИТЬ/ЗАДАТЬ ВОПРОС\n\n#наличие\nДоп фото👇",
+   "text": "Hysteric XXX The Cramps \"Rock 'N' Roll Monster Bash\" sweatshirt 🤩\n\n Hysteric XXX- это премиальная линейка бренда Hysteric Glamour\nThe Cramps — культовая американская группа, образованная в 1976 году, стоявшая у истоков жанра сайкобилли . Они сочетали панк-рок, рокабилли, блюз и эстетику фильмов ужасов.\n\n❗️SOLD ❗️\n\n•Size: S\n•Cond: 9/10 \n•ОРИГИНАЛ, любые проверки✅\n\n•Price: 5.900₽\nСПБ/ДОСТАВКА\n\n КУПИТЬ/ЗАДАТЬ ВОПРОС\n\n#продано\nДоп фото👇",
    "entities": [
     {
      "type": "blockquote",
@@ -7134,7 +7134,7 @@
     },
     {
      "type": "text_link",
-     "offset": 387,
+     "offset": 396,
      "length": 21,
      "url": "https://t.me/nasonchikh_mngr"
     }
@@ -7188,7 +7188,7 @@
    "item_ids": [
     62
    ],
-   "last_status": "available",
+   "last_status": "sold",
    "retired": false
   },
   {
@@ -20600,7 +20600,7 @@
    "part": 0,
    "status": "sold",
    "created_at": 1779295015,
-   "updated_at": 1796742054,
+   "updated_at": 1796742336,
    "hidden": false,
    "title": "Hysteric XXX The Cramps \"Rock 'N' Roll Monster Bash\" sweatshirt",
    "brand": null,
@@ -20612,7 +20612,7 @@
    "size_note": null,
    "condition": "9/10",
    "condition_note": null,
-   "price": 10900,
+   "price": 5900,
    "currency": "RUB",
    "authentic": true,
    "delivery": "СПБ/ДОСТАВКА",
