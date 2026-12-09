@@ -1369,11 +1369,19 @@
    "prev_status": "available",
    "other_id": null,
    "ts": 1796742624
+  },
+  {
+   "kind": "status",
+   "item_id": 130,
+   "status": "reserved",
+   "prev_status": "available",
+   "other_id": null,
+   "ts": 1796821321
   }
  ],
  "web": {
   "nasonchikh_wardrobe": {
-   "cursor": 942,
+   "cursor": 601,
    "full_done": true
   },
   "nasoncikh_express": {
@@ -1447,6 +1455,7 @@
   "nasonchikh_wardrobe/1737",
   "nasonchikh_wardrobe/1739",
   "nasonchikh_wardrobe/1740",
+  "nasonchikh_wardrobe/1741",
   "nasonchikh_wardrobe/181",
   "nasonchikh_wardrobe/182",
   "nasonchikh_wardrobe/190",
@@ -1533,7 +1542,8 @@
   "126": 1795893422,
   "62": 1796741966,
   "139": 1796559338,
-  "138": 1796742602
+  "138": 1796742602,
+  "130": 1796821102
  },
  "rescan": 2
 }
