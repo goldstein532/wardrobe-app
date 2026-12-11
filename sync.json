@@ -1385,11 +1385,19 @@
    "prev_status": "reserved",
    "other_id": null,
    "ts": 1797004481
+  },
+  {
+   "kind": "created",
+   "item_id": 145,
+   "status": "available",
+   "prev_status": null,
+   "other_id": null,
+   "ts": 1797011341
   }
  ],
  "web": {
   "nasonchikh_wardrobe": {
-   "cursor": null,
+   "cursor": 1324,
    "full_done": true
   },
   "nasoncikh_express": {
