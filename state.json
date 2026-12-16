@@ -16214,6 +16214,57 @@
    "item_ids": [],
    "last_status": null,
    "retired": false
+  },
+  {
+   "key": "-3867956109:m68",
+   "chat_id": -3867956109,
+   "chat_username": "nasoncikh_express",
+   "date": 1797417519,
+   "message_ids": [
+    68
+   ],
+   "text": "Покажу вещи, которые едут\n20 реакций на этом посте",
+   "entities": [],
+   "text_message_id": 68,
+   "photos": [],
+   "alias_of": null,
+   "item_ids": [],
+   "last_status": null,
+   "retired": false
+  },
+  {
+   "key": "-1184099784:m1761",
+   "chat_id": -1184099784,
+   "chat_username": "nasonchikh_wardrobe",
+   "date": 1797417529,
+   "message_ids": [
+    1761
+   ],
+   "text": "Покажу вещи, которые едут\n20 реакций на этом посте",
+   "entities": [],
+   "text_message_id": 1761,
+   "photos": [],
+   "alias_of": "-3867956109:m68",
+   "item_ids": [],
+   "last_status": null,
+   "retired": false
+  },
+  {
+   "key": "-1184099784:m1762",
+   "chat_id": -1184099784,
+   "chat_username": "nasonchikh_wardrobe",
+   "date": 1797417541,
+   "message_ids": [
+    1762
+   ],
+   "text": "Реакций и подписок на канал",
+   "entities": [],
+   "text_message_id": 1762,
+   "photos": [],
+   "alias_of": null,
+   "item_ids": [],
+   "last_status": null,
+   "retired": false
   }
  ],
  "msg_index": {
@@ -17225,7 +17276,10 @@
   "-1184099784:1755": "-1184099784:gw1752",
   "-1184099784:1756": "-1184099784:gw1752",
   "-1184099784:1757": "-1184099784:gw1752",
-  "-1184099784:1759": "-1184099784:m1759"
+  "-1184099784:1759": "-1184099784:m1759",
+  "-3867956109:68": "-3867956109:m68",
+  "-1184099784:1761": "-1184099784:m1761",
+  "-1184099784:1762": "-1184099784:m1762"
  },
  "items": [
   {
