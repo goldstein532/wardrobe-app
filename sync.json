@@ -1,5 +1,5 @@
 {
- "offset": 196436342,
+ "offset": 196436343,
  "threads": {},
  "pending": [
   {
@@ -1421,7 +1421,7 @@
  ],
  "web": {
   "nasonchikh_wardrobe": {
-   "cursor": 977,
+   "cursor": 657,
    "full_done": true
   },
   "nasoncikh_express": {
