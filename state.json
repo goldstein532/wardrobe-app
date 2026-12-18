@@ -16299,6 +16299,40 @@
    "item_ids": [],
    "last_status": null,
    "retired": false
+  },
+  {
+   "key": "-3867956109:m74",
+   "chat_id": -3867956109,
+   "chat_username": "nasoncikh_express",
+   "date": 1797612692,
+   "message_ids": [
+    74
+   ],
+   "text": "На руках на следующей неделе!",
+   "entities": [],
+   "text_message_id": 74,
+   "photos": [],
+   "alias_of": null,
+   "item_ids": [],
+   "last_status": null,
+   "retired": false
+  },
+  {
+   "key": "-1184099784:m1771",
+   "chat_id": -1184099784,
+   "chat_username": "nasonchikh_wardrobe",
+   "date": 1797612699,
+   "message_ids": [
+    1771
+   ],
+   "text": "На руках на следующей неделе!",
+   "entities": [],
+   "text_message_id": 1771,
+   "photos": [],
+   "alias_of": "-3867956109:m74",
+   "item_ids": [],
+   "last_status": null,
+   "retired": false
   }
  ],
  "msg_index": {
@@ -17315,7 +17349,9 @@
   "-1184099784:1761": "-1184099784:m1761",
   "-1184099784:1762": "-1184099784:m1762",
   "-1184099784:1766": "-1184099784:m1766",
-  "-1184099784:1767": "-1184099784:m1767"
+  "-1184099784:1767": "-1184099784:m1767",
+  "-3867956109:74": "-3867956109:m74",
+  "-1184099784:1771": "-1184099784:m1771"
  },
  "items": [
   {
