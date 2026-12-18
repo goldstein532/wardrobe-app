@@ -16265,6 +16265,23 @@
    "item_ids": [],
    "last_status": null,
    "retired": false
+  },
+  {
+   "key": "-1184099784:m1766",
+   "chat_id": -1184099784,
+   "chat_username": "nasonchikh_wardrobe",
+   "date": 1797577925,
+   "message_ids": [
+    1766
+   ],
+   "text": "Еще 9 реакций\n(Там вещь Maison Martin Margiela 1/🌎)",
+   "entities": [],
+   "text_message_id": 1766,
+   "photos": [],
+   "alias_of": null,
+   "item_ids": [],
+   "last_status": null,
+   "retired": false
   }
  ],
  "msg_index": {
@@ -17279,7 +17296,8 @@
   "-1184099784:1759": "-1184099784:m1759",
   "-3867956109:68": "-3867956109:m68",
   "-1184099784:1761": "-1184099784:m1761",
-  "-1184099784:1762": "-1184099784:m1762"
+  "-1184099784:1762": "-1184099784:m1762",
+  "-1184099784:1766": "-1184099784:m1766"
  },
  "items": [
   {
