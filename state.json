@@ -16350,6 +16350,40 @@
    "item_ids": [],
    "last_status": null,
    "retired": false
+  },
+  {
+   "key": "-1184099784:m1775",
+   "chat_id": -1184099784,
+   "chat_username": "nasonchikh_wardrobe",
+   "date": 1797795671,
+   "message_ids": [
+    1775
+   ],
+   "text": "Во вторник-среду новогодние скидки, а пока дайте реакций!!",
+   "entities": [],
+   "text_message_id": 1775,
+   "photos": [],
+   "alias_of": null,
+   "item_ids": [],
+   "last_status": null,
+   "retired": false
+  },
+  {
+   "key": "-1184099784:m1776",
+   "chat_id": -1184099784,
+   "chat_username": "nasonchikh_wardrobe",
+   "date": 1797795718,
+   "message_ids": [
+    1776
+   ],
+   "text": "Channel photo updated",
+   "entities": [],
+   "text_message_id": 1776,
+   "photos": [],
+   "alias_of": null,
+   "item_ids": [],
+   "last_status": null,
+   "retired": false
   }
  ],
  "msg_index": {
@@ -17369,7 +17403,9 @@
   "-1184099784:1767": "-1184099784:m1767",
   "-3867956109:74": "-3867956109:m74",
   "-1184099784:1771": "-1184099784:m1771",
-  "-1184099784:1772": "-1184099784:m1772"
+  "-1184099784:1772": "-1184099784:m1772",
+  "-1184099784:1775": "-1184099784:m1775",
+  "-1184099784:1776": "-1184099784:m1776"
  },
  "items": [
   {
