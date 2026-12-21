@@ -16384,6 +16384,102 @@
    "item_ids": [],
    "last_status": null,
    "retired": false
+  },
+  {
+   "key": "-1184099784:gw1777",
+   "chat_id": -1184099784,
+   "chat_username": "nasonchikh_wardrobe",
+   "date": 1797852013,
+   "message_ids": [
+    1777,
+    1778,
+    1779,
+    1780,
+    1781,
+    1782,
+    1783,
+    1784,
+    1785
+   ],
+   "text": "квинки кло\n\nРубинштейна 28Д",
+   "entities": [
+    {
+     "type": "text_link",
+     "offset": 0,
+     "length": 10,
+     "url": "https://t.me/quinqqi_store"
+    }
+   ],
+   "text_message_id": 1777,
+   "photos": [
+    {
+     "file_id": "https://cdn4.telesco.pe/file/TrDaO-6hRCG8WyjwNDgtAdskuP1S0uTAk0CXErxwyQ1tAyQoDsxQfPaNPD6GTzwGHpMDaDDICcQK41diNiys1C5Z2-3UbgygnO3Bkzzm0pfyAIlgzMW2dUYHiISSr2eIG096NKLUGxJeNp0Hs43YFjlr-TByT-iP2RNgMUH6Aqnx8iceDAEaoAkRfl8grv8W8auHmaKryg2fan_NLodoVvoAWbMusgJIsDDBdg-PMMt-TDrYu_BaGzB9miDDqL20N5YjiUzRCmv0fPE1VyGhPEYCgvHuLcDuCku2MLvnVSOxfSMf0zNYpw3Sq-GgU0DsJ5-iewpp1ecakbbUn2C-Vw.jpg",
+     "file_unique_id": "nasonchikh_wardrobe-1777",
+     "width": 0,
+     "height": 0,
+     "message_id": 1777
+    },
+    {
+     "file_id": "https://cdn4.telesco.pe/file/b27WCWgzCeV3sXvGLd7awefrGTvbJEfI8IJ8u81GxBunZONO3eMBRLlb32TrBKYQ6vJh-OtrurZHhe3noQtx8fiLs_DtVtaL_64QvRmTtpavXPO3YvvrDGc0EpSZ26m-1WwU3hBfnh_frwx8EyiHO5nxZsKsyIyOd22VhO_cign41HfUmfasZ-2x7QpMELC9fuTvu9Tw4_0szl76nw5ECgAZUONHb30pRivs4P5gQ-zA2qTCayf3zkpdEe8Hv7KwpaOUoBEdvXq9vomp4cG5bLANaKB1fUO0g4F_GgCcJTUHc-Vqe4MfTkvqY_CuuYqYlRh6DX2dBB0f8u2Ck9ozKg.jpg",
+     "file_unique_id": "nasonchikh_wardrobe-1778",
+     "width": 0,
+     "height": 0,
+     "message_id": 1778
+    },
+    {
+     "file_id": "https://cdn4.telesco.pe/file/uaxNUWF1LQOGgEdbwxBHgJXAJOiMZdmuTy-lyB8iiRuC1yzwRJ0hM_046pg-6SDmGfYQVLItba1R730X0s8nFxvQ2uGOAgYud6auDz1v9tdnbl0Qu5zXZ61hgAvrfOIB0BlVVrVQVrahBmbP1NHLcTfJinAqHqck3i480K2vQ2DYzd8bxkqWqbayjz-SUKg84kdT3HblBlAX5xZfw59fZjYOCbRkeyFN_tXOHV5hq-DELeNVD_F9mfDvmQKHa7XDvCFrD1j7uyHsqz8IidzG6CSC8lW6VIGWaYCiRLamZzIg5KAozI3XZhejJt2YTb9f4gGYo2hErUbSER89u7fU1w.jpg",
+     "file_unique_id": "nasonchikh_wardrobe-1779",
+     "width": 0,
+     "height": 0,
+     "message_id": 1779
+    },
+    {
+     "file_id": "https://cdn4.telesco.pe/file/ag_1UYgm85dg2ydUA-BLtki8df5ioo1FYK6Z_MIvYN4YkaZQ9Hwvw0HHMrLtSbKu3Wlzb0m6WouOsbp-1VgL58PCL7OZV4fWu2bO6FL13LFZojTyafQ54SqyOKDrBYmooc-C4XnxzDTsfUQRmoDP04pLnXfzbaNzYpM_TJ1mqyKL_0Lm2SseVb3ihioU2HnOJuL3ZEjATyicUkbZpOOhu5W8byYF-hpaNDeHS5cIr2USJOprUurErxlLMsnR4IPIeh7CVNliJl244FU7n3uJP1ocz-vSEoitQE-iaaJAyiTwVXUxwcPT4eLjlzTgHCbX2-W7JhkX942RmUDR_6hM7A.jpg",
+     "file_unique_id": "nasonchikh_wardrobe-1780",
+     "width": 0,
+     "height": 0,
+     "message_id": 1780
+    },
+    {
+     "file_id": "https://cdn4.telesco.pe/file/ju-W3-QiAfqBEeLiAWzL_qLw1SM_cveYVMRaTerT3y_wUzeos8SxtLm7z2aeJaklsbMN5DUh_dvejdYvt-1Ol8eiGg0bYtciLqWFwNLQVHnteTyaap5D26vQkjJHYULgrQzgpZpckTLq0azdyoM19gsTcdq2XnmlE6iGz0J18C6SY-0WMruMBTMgb2Y42DMdS8SSWvdEDm-yBzyLjUZ9_8kDwCmDwOUpifonQS0LWJKNnkJucc9Y0NjXW6pRGsKOTIubRU2rOZomzbJ0BlYuo2VhSj7hLb4RL-yinENk1H-t5SdNU4wpmFGuCBflvffGv-SQxuo-9ZdNqERf_Lh-AQ.jpg",
+     "file_unique_id": "nasonchikh_wardrobe-1781",
+     "width": 0,
+     "height": 0,
+     "message_id": 1781
+    },
+    {
+     "file_id": "https://cdn4.telesco.pe/file/j6mOnElIak5qwsKVVlli9lWCSL-bPNl_bNQC8Dk_TofUXctL59f9XMMrT9V3TUwU2_iMN9_GnDsfcfTZlmK0ATvICXfdx8Ea2qnglMDcpfAO7er7ZSYtitMN4uoDlbM2teck3XZGW7b6ltraYT7uUN4ZJFHNdswaEaAVYY-ZCJN5m2mqbdY9AMF9Fv2MdPrApVcUKR0UKfOYtqZ370yy4HkDWeAQMt85QhXQ-DWkHqL9mRXabRrl5a8l2wAcXApSUgiY01eZTNh-AEGvJRf4URA45z5oVvw2NITI5IsFdtnIj2DnW2Bv0YzjB02QpQkkPYphXDmUMCjuojgWRkaxyg.jpg",
+     "file_unique_id": "nasonchikh_wardrobe-1782",
+     "width": 0,
+     "height": 0,
+     "message_id": 1782
+    },
+    {
+     "file_id": "https://cdn4.telesco.pe/file/Zb_Y0uNYt9KNuJh-4wXxlWfeXNgSW6hq06AE4f91fEBLE5xk0CV0sRldrG6TOQMpQjL41sKJf-dEctJnaFjPTzuD_WEEgtkEPw4IZwg2MFqWenBnewg_anxMdzTuBAK2Yeste1oYENFPYfc7mkLMtCYeFwDm_UHTVexGihElGFTRNfAVzj7GwspV219wOXiHzqjL8tqU7f3cZ2TWvuV_0QtymJSvet-hsbLQdOJ1r4EBcq_cPrtat_LUq7jvLUeD8m9Hh2SRX3xXAU2ANFInTVVDCNZ0Nh5LiUo8J8gEYOTNEGZ359yLY80N9sLSTgaEVL2MD3oSQUgQ0QoDYT9nAw.jpg",
+     "file_unique_id": "nasonchikh_wardrobe-1783",
+     "width": 0,
+     "height": 0,
+     "message_id": 1783
+    },
+    {
+     "file_id": "https://cdn4.telesco.pe/file/jipxtORaDj2GZToTX0MTnTlHcoGsiy6upwdW4KtP89hCjaQCFnu85tUXfBFXGCJ8Nxf1M4rn-pRd36TK4AC9n7Q98MJNDCVaBJQIeJuYdMLX01Xauvp6lQieeeKostLVQi0zrLWzE2N1WjVpc501EW75JjktZruYSPHSfcfn58fZiz4SV0tDGJV3nVgkyqQLw18ESKGAZOpFYcRxhlIko83EvzDEJEvzdgp99dIfeNfe-9aRi-stMoR4smPmoXkB9oN-g-JEYfeB4E-oHZP_n4hNj4H0CfMP7nMC6mH3jsn21gcQyO06vWGMXAcpkkrQTf_LuvR5inTMgMkqIFSHgQ.jpg",
+     "file_unique_id": "nasonchikh_wardrobe-1784",
+     "width": 0,
+     "height": 0,
+     "message_id": 1784
+    },
+    {
+     "file_id": "https://cdn4.telesco.pe/file/PR2NBbgD9OYvvtN-hX-I-fiv35EsYJZr6w7CyyJDeGzRd8pw2E9YZxmv3SvJZ_xmV0z0-gEwtfA8tSI4ybR_gwZ2w2Yk9WYO2fOAJGWRHg8s6JM79pb3aaMEboEcmSZhviFQbnW3Np1BQvROzG12u821nYikdZPChOCWGr7cwzYvlyoECBjG6QnsDz_LrjhsQamBWxN4YXrUXWDPlRamWloD6_G0YxXIAXh-vJ9ZZgkHqWZAy5smz8iNHQW0BmBK-Kbp_DlsSuKUTZnU29IAbzBAZroCmC1VBwYfF3LDf3JIcfXEfljbHZmxZev8jEztXsykl4E6PGb7nqqPyxRgSw.jpg",
+     "file_unique_id": "nasonchikh_wardrobe-1785",
+     "width": 0,
+     "height": 0,
+     "message_id": 1785
+    }
+   ],
+   "alias_of": null,
+   "item_ids": [],
+   "last_status": null,
+   "retired": false
   }
  ],
  "msg_index": {
@@ -17405,7 +17501,16 @@
   "-1184099784:1771": "-1184099784:m1771",
   "-1184099784:1772": "-1184099784:m1772",
   "-1184099784:1775": "-1184099784:m1775",
-  "-1184099784:1776": "-1184099784:m1776"
+  "-1184099784:1776": "-1184099784:m1776",
+  "-1184099784:1777": "-1184099784:gw1777",
+  "-1184099784:1778": "-1184099784:gw1777",
+  "-1184099784:1779": "-1184099784:gw1777",
+  "-1184099784:1780": "-1184099784:gw1777",
+  "-1184099784:1781": "-1184099784:gw1777",
+  "-1184099784:1782": "-1184099784:gw1777",
+  "-1184099784:1783": "-1184099784:gw1777",
+  "-1184099784:1784": "-1184099784:gw1777",
+  "-1184099784:1785": "-1184099784:gw1777"
  },
  "items": [
   {
