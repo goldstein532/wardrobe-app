@@ -7318,7 +7318,7 @@
     746,
     747
    ],
-   "text": "Hysteric Glamour Zip Hoodie🤩\n\nКлевая зипка, красивый фит и приятный материал\nВещи из моего гардероба, дешево не отдам)\n\n•Size: M \n•Cond: 9/10 \n•ОРИГИНАЛ, любые проверки✅\n\n•Price: 14.900₽\nСПБ/ДОСТАВКА\n\n КУПИТЬ/ЗАДАТЬ ВОПРОС\n\n#наличие\nДоп фото👇",
+   "text": "Hysteric Glamour Zip Hoodie🤩\n\nКлевая зипка, красивый фит и приятный материал\nВещи из моего гардероба, дешево не отдам)\n\n•Size: M \n•Cond: 9/10 \n•ОРИГИНАЛ, любые проверки✅\n\n❗️SOLD ❗️\n\n•Price: 14.900₽\nСПБ/ДОСТАВКА\n\n КУПИТЬ/ЗАДАТЬ ВОПРОС\n\n#продано\nДоп фото👇",
    "entities": [
     {
      "type": "blockquote",
@@ -7327,7 +7327,7 @@
     },
     {
      "type": "text_link",
-     "offset": 202,
+     "offset": 213,
      "length": 21,
      "url": "https://t.me/nasonchikh_mngr"
     }
@@ -7381,7 +7381,7 @@
    "item_ids": [
     64
    ],
-   "last_status": "available",
+   "last_status": "sold",
    "retired": false
   },
   {
@@ -21524,9 +21524,9 @@
    "id": 64,
    "post_key": "-1184099784:gw742",
    "part": 0,
-   "status": "available",
+   "status": "sold",
    "created_at": 1779297507,
-   "updated_at": 1795067411,
+   "updated_at": 1798651103,
    "hidden": false,
    "title": "Hysteric Glamour Zip Hoodie",
    "brand": "Hysteric Glamour",
@@ -21594,7 +21594,7 @@
      742
     ]
    ],
-   "status_changed_at": 1794516233,
+   "status_changed_at": 1798651103,
    "sale_price": 12900,
    "sale_at": 1795067193
   },
