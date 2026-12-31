@@ -16573,7 +16573,7 @@
     1800,
     1801
    ],
-   "text": "Saint Laurent Paris Opyum Leather Bracelet ➕\n\nминимализм с одним из самых узнаваемых символов Дома. Чёрный кожаный ремешок дополнен металлической монограммой YSL в серебристом исполнении. Контраст гладкой кожи и холодного блеска металла создаёт лаконичный аксессуар без лишнего декора.\n•Size: L (на тонкую-среднюю руку)\n•Cond: 9/10 \n•ОРИГИНАЛ, любые проверки✅\n\n•Price: 17.900₽\nСПБ/ДОСТАВКА\n\n КУПИТЬ/ЗАДАТЬ ВОПРОС\n\n#наличие\nДоп фото👇",
+   "text": "Saint Laurent Paris Opyum Leather Bracelet ➕\n\nминимализм с одним из самых узнаваемых символов Дома. Чёрный кожаный ремешок дополнен металлической монограммой YSL в серебристом исполнении. Контраст гладкой кожи и холодного блеска металла создаёт лаконичный аксессуар без лишнего декора.\n•Size: L (на тонкую-среднюю руку)\n•Cond: 9/10 \n•ОРИГИНАЛ, любые проверки✅\n\n❗️SOLD ❗️\n\n•Price: 17.900₽\nСПБ/ДОСТАВКА\n\n КУПИТЬ/ЗАДАТЬ ВОПРОС\n\n#продано\nДоп фото👇",
    "entities": [
     {
      "type": "blockquote",
@@ -16582,7 +16582,7 @@
     },
     {
      "type": "text_link",
-     "offset": 391,
+     "offset": 402,
      "length": 21,
      "url": "https://t.me/nasonchikh_mngr"
     }
@@ -16636,7 +16636,7 @@
    "item_ids": [
     148
    ],
-   "last_status": "available",
+   "last_status": "sold",
    "retired": false
   },
   {
@@ -27940,9 +27940,9 @@
    "id": 148,
    "post_key": "-1184099784:gw1796",
    "part": 0,
-   "status": "reserved",
+   "status": "sold",
    "created_at": 1798215888,
-   "updated_at": 1798452538,
+   "updated_at": 1798718500,
    "hidden": false,
    "title": "Saint Laurent Paris Opyum Leather Bracelet",
    "brand": "Saint Laurent",
@@ -28010,7 +28010,7 @@
      1796
     ]
    ],
-   "status_changed_at": 1798452538,
+   "status_changed_at": 1798718500,
    "sale_price": null,
    "sale_at": 0
   },
