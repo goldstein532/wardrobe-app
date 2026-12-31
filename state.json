@@ -16734,6 +16734,40 @@
    ],
    "last_status": "available",
    "retired": false
+  },
+  {
+   "key": "-1184099784:m1816",
+   "chat_id": -1184099784,
+   "chat_username": "nasonchikh_wardrobe",
+   "date": 1798741706,
+   "message_ids": [
+    1816
+   ],
+   "text": "🎅\nВсем спасибо за этот год\n\nПроект сильно вырос и в 2027 году я не собираюсь останавливаться",
+   "entities": [],
+   "text_message_id": 1816,
+   "photos": [],
+   "alias_of": null,
+   "item_ids": [],
+   "last_status": null,
+   "retired": false
+  },
+  {
+   "key": "-1184099784:m1817",
+   "chat_id": -1184099784,
+   "chat_username": "nasonchikh_wardrobe",
+   "date": 1798741718,
+   "message_ids": [
+    1817
+   ],
+   "text": "В начале января новый дроп",
+   "entities": [],
+   "text_message_id": 1817,
+   "photos": [],
+   "alias_of": null,
+   "item_ids": [],
+   "last_status": null,
+   "retired": false
   }
  ],
  "msg_index": {
@@ -17783,7 +17817,9 @@
   "-1184099784:1805": "-1184099784:gw1803",
   "-1184099784:1806": "-1184099784:gw1803",
   "-1184099784:1807": "-1184099784:gw1803",
-  "-1184099784:1808": "-1184099784:gw1803"
+  "-1184099784:1808": "-1184099784:gw1803",
+  "-1184099784:1816": "-1184099784:m1816",
+  "-1184099784:1817": "-1184099784:m1817"
  },
  "items": [
   {
