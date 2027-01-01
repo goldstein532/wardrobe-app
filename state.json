@@ -16768,6 +16768,30 @@
    "item_ids": [],
    "last_status": null,
    "retired": false
+  },
+  {
+   "key": "-1184099784:m1818",
+   "chat_id": -1184099784,
+   "chat_username": "nasonchikh_wardrobe",
+   "date": 1798809061,
+   "message_ids": [
+    1818
+   ],
+   "text": "Где можно купить подписку спотифай?\n@nasonchikh_mngr",
+   "entities": [
+    {
+     "type": "text_link",
+     "offset": 36,
+     "length": 16,
+     "url": "https://t.me/nasonchikh_mngr"
+    }
+   ],
+   "text_message_id": 1818,
+   "photos": [],
+   "alias_of": null,
+   "item_ids": [],
+   "last_status": null,
+   "retired": false
   }
  ],
  "msg_index": {
@@ -17819,7 +17843,8 @@
   "-1184099784:1807": "-1184099784:gw1803",
   "-1184099784:1808": "-1184099784:gw1803",
   "-1184099784:1816": "-1184099784:m1816",
-  "-1184099784:1817": "-1184099784:m1817"
+  "-1184099784:1817": "-1184099784:m1817",
+  "-1184099784:1818": "-1184099784:m1818"
  },
  "items": [
   {
